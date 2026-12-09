@@ -1926,4 +1926,221 @@ body {
     }
 
 }
-    
+
+
+
+
+
+
+
+/* =====================================
+   FEATURES SECTION
+===================================== */
+
+.features-section {
+    width: 100%;
+    padding: 45px 20px;
+    background: #ffffff;
+}
+
+.features-container {
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 24px;
+}
+
+
+/* FEATURE CARD */
+
+.features-card {
+    background: #ffffff;
+
+    border: 1px solid #e5e5e9;
+    border-radius: 25px;
+
+    padding: 35px;
+
+    min-height: 245px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+
+    cursor: pointer;
+}
+
+
+/* ICON BOX */
+
+.features-icon {
+    width: 62px;
+    height: 62px;
+
+    background: #f3f3f5;
+    color: #111111;
+
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 23px;
+
+    transition:
+        background 0.35s ease,
+        color 0.35s ease,
+        transform 0.35s ease;
+}
+
+
+/* ICON */
+
+.features-icon svg {
+    width: 25px;
+    height: 25px;
+
+    transition: transform 0.35s ease;
+}
+
+
+/* TITLE */
+
+.features-card h3 {
+    color: #111111;
+
+    font-size: 20px;
+    font-weight: 750;
+
+    margin: 0 0 12px;
+
+    transition: color 0.3s ease;
+}
+
+
+/* DESCRIPTION */
+
+.features-card p {
+    color: #666875;
+
+    font-size: 17px;
+    line-height: 1.55;
+
+    margin: 0;
+
+    max-width: 300px;
+}
+
+
+/* =====================================
+   HOVER EFFECT
+===================================== */
+
+.features-card:hover {
+    transform: translateY(-9px);
+
+    border-color: transparent;
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ICON BLACK ON HOVER */
+
+.features-card:hover .features-icon {
+    background: #111111;
+    color: #ffffff;
+
+    transform: scale(1.04);
+}
+
+
+/* ICON ANIMATION */
+
+.features-card:hover .features-icon svg {
+    transform: scale(1.08);
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.features-card:focus-within {
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .features-section {
+        padding: 30px 15px;
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .features-card {
+        min-height: 220px;
+        padding: 28px;
+        border-radius: 22px;
+    }
+
+    .features-card h3 {
+        font-size: 19px;
+    }
+
+    .features-card p {
+        font-size: 16px;
+    }
+
+}
+
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .features-card,
+    .features-icon,
+    .features-icon svg {
+        transition: none;
+    }
+
+    .features-card:hover {
+        transform: none;
+    }
+
+}
