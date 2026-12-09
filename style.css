@@ -2398,3 +2398,312 @@ body {
     }
 
 }
+
+
+
+
+
+/* =====================================
+   NEWSLETTER SECTION
+===================================== */
+
+.newsletter-section {
+    width: 100%;
+
+    padding: 45px 20px;
+
+    background: #ffffff;
+}
+
+
+/* MAIN CONTAINER */
+
+.newsletter-container {
+    width: 100%;
+    max-width: 1500px;
+
+    min-height: 264px;
+
+    margin: 0 auto;
+
+    padding: 55px 70px;
+
+    background: #111111;
+
+    border-radius: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+}
+
+
+/* =====================================
+   TEXT CONTENT
+===================================== */
+
+.newsletter-content {
+    flex: 1;
+}
+
+.newsletter-content h2 {
+    color: #ffffff;
+
+    font-size: clamp(32px, 3vw, 52px);
+
+    font-weight: 800;
+
+    letter-spacing: -1.5px;
+
+    line-height: 1.15;
+
+    margin: 0 0 15px;
+}
+
+.newsletter-content p {
+    color: #c8c8c8;
+
+    font-size: 18px;
+
+    line-height: 1.55;
+
+    margin: 0;
+}
+
+
+/* =====================================
+   EMAIL FORM
+===================================== */
+
+.newsletter-form {
+    width: 525px;
+
+    min-height: 75px;
+
+    padding: 7px;
+
+    background: #ffffff;
+
+    border-radius: 50px;
+
+    display: flex;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    transition: box-shadow 0.3s ease;
+}
+
+
+/* INPUT */
+
+.newsletter-form input {
+    flex: 1;
+
+    min-width: 0;
+
+    height: 60px;
+
+    padding: 0 23px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #111111;
+
+    font-family: inherit;
+
+    font-size: 18px;
+}
+
+.newsletter-form input::placeholder {
+    color: #777777;
+
+    opacity: 1;
+}
+
+
+/* INPUT FOCUS */
+
+.newsletter-form:focus-within {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.25);
+}
+
+
+/* SEND BUTTON */
+
+.newsletter-form button {
+    min-width: 100px;
+
+    height: 60px;
+
+    padding: 0 28px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: #111111;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* BUTTON HOVER */
+
+.newsletter-form button:hover {
+    background: #ff573d;
+
+    transform: scale(1.04);
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .newsletter-container {
+        padding: 45px 35px;
+
+        gap: 30px;
+    }
+
+    .newsletter-content h2 {
+        font-size: 34px;
+    }
+
+    .newsletter-content p {
+        font-size: 16px;
+    }
+
+    .newsletter-form {
+        width: 380px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .newsletter-section {
+        padding: 30px 15px;
+    }
+
+    .newsletter-container {
+        min-height: auto;
+
+        padding: 40px 25px;
+
+        border-radius: 27px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 30px;
+    }
+
+    .newsletter-content {
+        width: 100%;
+    }
+
+    .newsletter-content h2 {
+        font-size: 32px;
+
+        letter-spacing: -1px;
+    }
+
+    .newsletter-content p {
+        font-size: 15px;
+    }
+
+    .newsletter-desktop-break {
+        display: none;
+    }
+
+    .newsletter-form {
+        width: 100%;
+
+        min-height: 65px;
+    }
+
+    .newsletter-form input {
+        height: 52px;
+
+        padding: 0 14px;
+
+        font-size: 15px;
+    }
+
+    .newsletter-form button {
+        min-width: 80px;
+
+        height: 52px;
+
+        padding: 0 20px;
+
+        font-size: 14px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .newsletter-container {
+        padding: 30px 18px;
+    }
+
+    .newsletter-content h2 {
+        font-size: 27px;
+    }
+
+    .newsletter-form input {
+        font-size: 13px;
+        padding: 0 10px;
+    }
+
+    .newsletter-form button {
+        min-width: 70px;
+        padding: 0 15px;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .newsletter-form,
+    .newsletter-form button {
+        transition: none;
+    }
+
+}
