@@ -25,33 +25,38 @@
 </head>
 <body>
 
-    <header class="navbar">
 
-        <!-- Logo -->
-        <div class="logo">
-            <span class="logo-icon">T</span>
-            <h2>Techora</h2>
-        </div>
+<header class="navbar">
 
-        <!-- Navigation -->
-        <nav>
-            <ul class="nav-links">
-                <li><a href="#" class="active">Home</a></li>
-                <li><a href="#">Shop</a></li>
-                <li><a href="#" class="active">Watches</a></li>
-                <li><a href="#">Audio</a></li>
-                <li><a href="#">Checkout</a></li>
-            </ul>
-        </nav>
+    <!-- Logo -->
+    <div class="logo">
+        <span class="logo-icon">T</span>
+        <h2>Techora</h2>
+    </div>
 
-        <!-- Icons -->
-        <div class="nav-icons">
-            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
-            <a href="#"><i class="fa-solid fa-bag-shopping"></i></a>
-        </div>
+    <!-- Navigation -->
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#watches">Watches</a></li>
+            <li><a href="#audio">Audio</a></li>
+            <li><a href="#checkout">Checkout</a></li>
+        </ul>
+    </nav>
 
-    </header>
+    <!-- Icons -->
+    <div class="nav-icons">
+        <a href="#products" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
 
+        <a href="#checkout" aria-label="Shopping cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+        </a>
+    </div>
+
+</header>
 
 <!-- ================= HERO SECTION START ================= -->
 
@@ -343,240 +348,222 @@
 
 <!-- ========== COLLECTION SECTION START ========== -->
 
-<section class="collection-section">
+<!-- ============== COLLECTION SECTION ============== -->
 
-    <!-- COLLECTION HEADER -->
-
-    <div class="collection-header">
-
-        <div class="collection-heading">
-            <h2>Featured collection</h2>
-            <p>Hand-picked favorites from our customers</p>
-        </div>
-
-        <a href="#" class="collection-all-btn">
-            View all products <span>→</span>
-        </a>
-
-    </div>
-
-
-    <!-- PRODUCTS CONTAINER -->
+<section class="collection-section" id="products">
 
     <div class="collection-container">
 
+        <!-- HEADER -->
+        <div class="collection-header">
+            <p>OUR COLLECTION</p>
+            <h2>Explore our products</h2>
+        </div>
 
-        <!-- PRODUCT 1 -->
+        <!-- PRODUCTS GRID -->
+        <div class="collection-grid">
 
-        <div class="collection-card">
+            <!-- PRODUCT 1 -->
+            <div class="collection-card">
 
-            <div class="collection-image-box">
-
-                <span class="collection-badge collection-new">
-                    New
-                </span>
-
-                <span class="collection-category">
-                    Watches
-                </span>
-
-                <img
-                src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=700"
-                alt="Pulse Ultra Smartwatch">
-
-            </div>
-
-            <div class="collection-product-info">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600"
+                         alt="Pulse Ultra Smartwatch">
+                </div>
 
                 <h3>Pulse Ultra Smartwatch</h3>
 
-                <div class="collection-rating-price">
-
-                    <p>
-                        <i class="fa-solid fa-star"></i>
-                        4.9 <span>(1.4k reviews)</span>
-                    </p>
-
+                <div class="collection-info">
+                    <span class="collection-rating">★ 4.8 <small>(12 reviews)</small></span>
                     <strong>$199</strong>
-
                 </div>
 
                 <div class="collection-actions">
-
-                    <a href="#" class="collection-cart-btn">
-                        Add to Cart
-                    </a>
-
-                    <a href="#" class="collection-view-btn">
-                        View
-                    </a>
-
+                    <button class="collection-add">Add to Cart</button>
+                    <button class="collection-view">View</button>
                 </div>
 
             </div>
 
-        </div>
 
+            <!-- PRODUCT 2 -->
+            <div class="collection-card">
 
-        <!-- PRODUCT 2 -->
-
-        <div class="collection-card">
-
-            <div class="collection-image-box">
-
-                <span class="collection-badge collection-hot">
-                    Hot
-                </span>
-
-                <span class="collection-category">
-                    Audio
-                </span>
-
-                <img
-                src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=700"
-                alt="Silence ANC Max">
-
-            </div>
-
-            <div class="collection-product-info">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                         alt="Silence ANC Max">
+                </div>
 
                 <h3>Silence ANC Max</h3>
 
-                <div class="collection-rating-price">
-
-                    <p>
-                        <i class="fa-solid fa-star"></i>
-                        4.9 <span>(2.3k reviews)</span>
-                    </p>
-
+                <div class="collection-info">
+                    <span class="collection-rating">★ 4.9 <small>(21 reviews)</small></span>
                     <strong>$249</strong>
-
                 </div>
 
                 <div class="collection-actions">
-
-                    <a href="#" class="collection-cart-btn">
-                        Add to Cart
-                    </a>
-
-                    <a href="#" class="collection-view-btn">
-                        View
-                    </a>
-
+                    <button class="collection-add">Add to Cart</button>
+                    <button class="collection-view">View</button>
                 </div>
 
             </div>
 
-        </div>
 
+            <!-- PRODUCT 3 -->
+            <div class="collection-card">
 
-        <!-- PRODUCT 3 -->
-
-        <div class="collection-card">
-
-            <div class="collection-image-box">
-
-                <span class="collection-badge collection-hot">
-                    Hot
-                </span>
-
-                <span class="collection-category">
-                    Audio
-                </span>
-
-                <img
-                src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=700"
-                alt="Buds Air Pro">
-
-            </div>
-
-            <div class="collection-product-info">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600"
+                         alt="Buds Air Pro">
+                </div>
 
                 <h3>Buds Air Pro</h3>
 
-                <div class="collection-rating-price">
-
-                    <p>
-                        <i class="fa-solid fa-star"></i>
-                        4.8 <span>(2.0k reviews)</span>
-                    </p>
-
+                <div class="collection-info">
+                    <span class="collection-rating">★ 4.5 <small>(18 reviews)</small></span>
                     <strong>$129</strong>
-
                 </div>
 
                 <div class="collection-actions">
-
-                    <a href="#" class="collection-cart-btn">
-                        Add to Cart
-                    </a>
-
-                    <a href="#" class="collection-view-btn">
-                        View
-                    </a>
-
+                    <button class="collection-add">Add to Cart</button>
+                    <button class="collection-view">View</button>
                 </div>
 
             </div>
 
-        </div>
 
+            <!-- PRODUCT 4 -->
+            <div class="collection-card">
 
-        <!-- PRODUCT 4 -->
-
-        <div class="collection-card">
-
-            <div class="collection-image-box">
-
-                <span class="collection-badge collection-hot">
-                    Hot
-                </span>
-
-                <span class="collection-category">
-                    Audio
-                </span>
-
-                <img
-                src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=700"
-                alt="Boom Portable Speaker">
-
-            </div>
-
-            <div class="collection-product-info">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600"
+                         alt="Boom Portable Speaker">
+                </div>
 
                 <h3>Boom Portable Speaker</h3>
 
-                <div class="collection-rating-price">
-
-                    <p>
-                        <i class="fa-solid fa-star"></i>
-                        4.7 <span>(1.5k reviews)</span>
-                    </p>
-
+                <div class="collection-info">
+                    <span class="collection-rating">★ 4.7 <small>(16 reviews)</small></span>
                     <strong>$79</strong>
-
                 </div>
 
                 <div class="collection-actions">
+                    <button class="collection-add">Add to Cart</button>
+                    <button class="collection-view">View</button>
+                </div>
 
-                    <a href="#" class="collection-cart-btn">
-                        Add to Cart
-                    </a>
+            </div>
 
-                    <a href="#" class="collection-view-btn">
-                        View
-                    </a>
 
+            <!-- PRODUCT 5 -->
+            <div class="collection-card">
+
+                <div class="collection-image">
+                    <span class="collection-badge">Watches</span>
+
+                    <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600"
+                         alt="Pulse Active Band">
+                </div>
+
+                <h3>Pulse Active Band</h3>
+
+                <div class="collection-info">
+                    <span class="collection-rating">★ 4.7 <small>(15 reviews)</small></span>
+                    <strong>$149</strong>
+                </div>
+
+                <div class="collection-actions">
+                    <button class="collection-add">Add to Cart</button>
+                    <button class="collection-view">View</button>
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 6 -->
+            <div class="collection-card">
+
+                <div class="collection-image">
+                    <span class="collection-badge collection-hot">New</span>
+                    <span class="collection-category">Phones</span>
+
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+                         alt="Nova Ultra 5G">
+                </div>
+
+                <h3>Nova Ultra 5G</h3>
+
+                <div class="collection-info">
+                    <span class="collection-rating">★ 4.8 <small>(25 reviews)</small></span>
+                    <strong>$899</strong>
+                </div>
+
+                <div class="collection-actions">
+                    <button class="collection-add">Add to Cart</button>
+                    <button class="collection-view">View</button>
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 7 -->
+            <div class="collection-card">
+
+                <div class="collection-image">
+                    <span class="collection-badge collection-hot">Hot</span>
+                    <span class="collection-category">Cameras</span>
+
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+                         alt="Vision Mirrorless">
+                </div>
+
+                <h3>Vision Mirrorless</h3>
+
+                <div class="collection-info">
+                    <span class="collection-rating">★ 4.9 <small>(20 reviews)</small></span>
+                    <strong>$549</strong>
+                </div>
+
+                <div class="collection-actions">
+                    <button class="collection-add">Add to Cart</button>
+                    <button class="collection-view">View</button>
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 8 -->
+            <div class="collection-card">
+
+                <div class="collection-image">
+                    <span class="collection-badge collection-hot">New</span>
+                    <span class="collection-category">Accessories</span>
+
+                    <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?w=600"
+                         alt="Retro Mechanical Keyboard">
+                </div>
+
+                <h3>Retro Mechanical Keyboard</h3>
+
+                <div class="collection-info">
+                    <span class="collection-rating">★ 4.8 <small>(19 reviews)</small></span>
+                    <strong>$89</strong>
+                </div>
+
+                <div class="collection-actions">
+                    <button class="collection-add">Add to Cart</button>
+                    <button class="collection-view">View</button>
                 </div>
 
             </div>
 
         </div>
-
 
     </div>
 
 </section>
+
+<!-- ============== COLLECTION SECTION END ============== -->
 
 <!-- ========== COLLECTION SECTION END ========== -->
 
@@ -832,6 +819,94 @@
 </section>
 
 <!-- ========== NEWSLETTER SECTION END ========== -->
+
+<!-- ========== FOOTER SECTION START ========== -->
+
+<footer class="tech-footer">
+
+    <div class="tech-footer-container">
+
+        <!-- BRAND COLUMN -->
+        <div class="tech-footer-brand">
+
+            <div class="tech-footer-logo">
+
+                <span class="tech-footer-logo-icon">T</span>
+
+                <h2>Techora</h2>
+
+            </div>
+
+            <p>
+                Smart gadgets for everyday life. A demo store
+                built with plain HTML, CSS and a little JavaScript.
+            </p>
+
+        </div>
+
+
+        <!-- SHOP COLUMN -->
+        <div class="tech-footer-column">
+
+            <h3>Shop</h3>
+
+            <ul>
+                <li><a href="#watches">Watches</a></li>
+                <li><a href="#audio">Audio</a></li>
+                <li><a href="#phones">Phones</a></li>
+                <li><a href="#accessories">Accessories</a></li>
+            </ul>
+
+        </div>
+
+
+        <!-- PAGES COLUMN -->
+        <div class="tech-footer-column">
+
+            <h3>Pages</h3>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">All products</a></li>
+                <li><a href="#checkout">Checkout</a></li>
+            </ul>
+
+        </div>
+
+
+        <!-- SUPPORT COLUMN -->
+        <div class="tech-footer-column">
+
+            <h3>Support</h3>
+
+            <ul>
+                <li><a href="#shipping">Shipping</a></li>
+                <li><a href="#returns">Returns</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+    <div class="tech-footer-bottom">
+
+        <p>
+            © 2026 Techora. Student project, not a real store.
+        </p>
+
+        <a href="https://unsplash.com/" target="_blank"
+           rel="noopener noreferrer">
+            Photos from Unsplash
+        </a>
+
+    </div>
+
+</footer>
+
+<!-- ========== FOOTER SECTION END ========== -->
 
 </body>
 </html>
