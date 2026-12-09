@@ -1220,3 +1220,710 @@ body {
     }
 
 }
+
+
+
+
+
+
+
+
+
+/* =========================================
+   COLLECTION SECTION
+========================================= */
+
+.collection-section {
+    width: 100%;
+    padding: 65px 30px;
+    background: #ffffff;
+}
+
+.collection-header {
+    max-width: 1500px;
+    margin: 0 auto 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+/* HEADER TITLE */
+
+.collection-heading h2 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+.collection-heading p {
+    font-size: 19px;
+    color: #777777;
+}
+
+
+/* VIEW ALL BUTTON */
+
+.collection-all-btn {
+    padding: 18px 28px;
+
+    border: 1px solid #eeeeee;
+    border-radius: 50px;
+
+    text-decoration: none;
+    color: #111111;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.collection-all-btn span {
+    margin-left: 5px;
+}
+
+.collection-all-btn:hover {
+    background: #111111;
+    color: #ffffff;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+
+/* =========================================
+   PRODUCTS CONTAINER
+========================================= */
+
+.collection-container {
+    max-width: 1500px;
+    margin: auto;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 25px;
+}
+
+
+/* PRODUCT CARD */
+
+.collection-card {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: 0.3s ease;
+}
+
+
+/* =========================================
+   PRODUCT IMAGE
+========================================= */
+
+.collection-image-box {
+    width: 100%;
+    height: 355px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 25px;
+
+    background: #f2f2f2;
+}
+
+.collection-image-box img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* IMAGE ZOOM HOVER */
+
+.collection-card:hover .collection-image-box img {
+    transform: scale(1.07);
+}
+
+
+/* PRODUCT BADGES */
+
+.collection-badge {
+    position: absolute;
+
+    top: 15px;
+    left: 15px;
+
+    padding: 8px 16px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    color: #ffffff;
+
+    z-index: 2;
+}
+
+.collection-new,
+.collection-hot {
+    background: #ff573d;
+}
+
+
+/* CATEGORY BADGE */
+
+.collection-category {
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    padding: 9px 17px;
+
+    border-radius: 30px;
+
+    background: #ffffff;
+    color: #111111;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   PRODUCT INFORMATION
+========================================= */
+
+.collection-product-info {
+    padding-top: 18px;
+}
+
+.collection-product-info h3 {
+    font-size: 19px;
+    font-weight: 750;
+
+    color: #111111;
+
+    margin-bottom: 14px;
+
+    transition: color 0.3s ease;
+}
+
+.collection-card:hover .collection-product-info h3 {
+    color: #ff573d;
+}
+
+
+/* RATING AND PRICE */
+
+.collection-rating-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    margin-bottom: 22px;
+}
+
+.collection-rating-price p {
+    color: #777777;
+    font-size: 14px;
+}
+
+.collection-rating-price p i {
+    color: #ffae24;
+    font-size: 13px;
+}
+
+.collection-rating-price p span {
+    color: #999999;
+}
+
+.collection-rating-price strong {
+    color: #111111;
+    font-size: 23px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   PRODUCT BUTTONS
+========================================= */
+
+.collection-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.collection-cart-btn,
+.collection-view-btn {
+    flex: 1;
+
+    min-height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 40px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+
+/* ADD TO CART */
+
+.collection-cart-btn {
+    background: #ffffff;
+    color: #111111;
+
+    border: 1px solid #e8e8e8;
+}
+
+.collection-cart-btn:hover {
+    background: #ff573d;
+    color: #ffffff;
+
+    border-color: #ff573d;
+
+    transform: translateY(-4px);
+}
+
+
+/* VIEW BUTTON */
+
+.collection-view-btn {
+    background: #111111;
+    color: #ffffff;
+
+    border: 1px solid #111111;
+}
+
+.collection-view-btn:hover {
+    background: #ffffff;
+    color: #111111;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 18px rgba(0,0,0,0.10);
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .collection-container {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .collection-card {
+        flex: 0 0 calc(50% - 13px);
+    }
+
+    .collection-image-box {
+        height: 320px;
+    }
+
+    .collection-heading h2 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .collection-section {
+        padding: 45px 15px;
+    }
+
+    .collection-header {
+        align-items: flex-start;
+        flex-direction: column;
+
+        margin-bottom: 30px;
+    }
+
+    .collection-heading h2 {
+        font-size: 29px;
+    }
+
+    .collection-heading p {
+        font-size: 14px;
+    }
+
+    .collection-all-btn {
+        padding: 13px 20px;
+        font-size: 14px;
+    }
+
+    .collection-container {
+        gap: 30px 15px;
+    }
+
+    .collection-card {
+        flex: 0 0 calc(50% - 8px);
+    }
+
+    .collection-image-box {
+        height: 220px;
+        border-radius: 18px;
+    }
+
+    .collection-badge,
+    .collection-category {
+        top: 10px;
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+
+    .collection-badge {
+        left: 8px;
+    }
+
+    .collection-category {
+        right: 8px;
+    }
+
+    .collection-product-info h3 {
+        font-size: 14px;
+    }
+
+    .collection-rating-price {
+        flex-wrap: wrap;
+        margin-bottom: 13px;
+    }
+
+    .collection-rating-price p {
+        font-size: 11px;
+    }
+
+    .collection-rating-price strong {
+        font-size: 18px;
+    }
+
+    .collection-actions {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .collection-cart-btn,
+    .collection-view-btn {
+        width: 100%;
+        min-height: 43px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* VERY SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .collection-card {
+        flex: 0 0 100%;
+    }
+
+    .collection-image-box {
+        height: 280px;
+    }
+
+    .collection-actions {
+        flex-direction: row;
+    }
+
+}
+
+
+
+
+/* =====================================
+   SEASON SALE SECTION
+===================================== */
+
+.season-sale-section {
+    width: calc(100% - 40px);
+    max-width: 1500px;
+    min-height: 508px;
+
+    margin: 40px auto;
+    padding: 75px;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    border-radius: 40px;
+
+    background: #222;
+}
+
+
+/* BACKGROUND IMAGE */
+
+.season-sale-background {
+    position: absolute;
+    inset: 0;
+
+    background-image: url("https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1800");
+
+    background-size: cover;
+    background-position: center;
+
+    z-index: 0;
+
+    animation: season-sale-image-move 12s ease-in-out infinite alternate;
+}
+
+
+/* DARK OVERLAY */
+
+.season-sale-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.68);
+
+    z-index: 1;
+}
+
+
+/* CONTENT */
+
+.season-sale-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 570px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* LABEL */
+
+.season-sale-label {
+    color: #ff9c89;
+
+    font-size: 16px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 22px;
+}
+
+
+/* TITLE */
+
+.season-sale-title {
+    color: #ffffff;
+
+    font-size: clamp(38px, 4vw, 60px);
+
+    font-weight: 800;
+    line-height: 1.12;
+
+    letter-spacing: -2px;
+
+    margin-bottom: 22px;
+}
+
+
+/* DESCRIPTION */
+
+.season-sale-description {
+    color: #dedede;
+
+    font-size: 19px;
+    line-height: 1.65;
+
+    max-width: 550px;
+
+    margin-bottom: 32px;
+}
+
+
+/* BUTTON */
+
+.season-sale-button {
+    min-height: 68px;
+
+    padding: 0 38px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ff573d;
+    color: #ffffff;
+
+    border: 2px solid #ff573d;
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    transition: all 0.4s ease;
+}
+
+
+/* BUTTON HOVER */
+
+.season-sale-button:hover {
+    background: #ffffff;
+    color: #ff573d;
+
+    transform: translateY(-7px);
+
+    box-shadow: 0 15px 30px rgba(255, 87, 61, 0.3);
+}
+
+
+/* BACKGROUND ANIMATION */
+
+@keyframes season-sale-image-move {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .season-sale-section {
+        min-height: 450px;
+        padding: 55px 40px;
+    }
+
+    .season-sale-title {
+        font-size: 48px;
+    }
+
+    .season-sale-description {
+        font-size: 17px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .season-sale-section {
+        width: calc(100% - 24px);
+
+        min-height: 420px;
+
+        padding: 40px 25px;
+
+        border-radius: 25px;
+    }
+
+    .season-sale-content {
+        max-width: 100%;
+    }
+
+    .season-sale-label {
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+
+    .season-sale-title {
+        font-size: 39px;
+        letter-spacing: -1.5px;
+    }
+
+    .season-sale-description {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .season-sale-button {
+        min-height: 58px;
+        padding: 0 27px;
+        font-size: 15px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .season-sale-section {
+        padding: 35px 20px;
+        min-height: 390px;
+    }
+
+    .season-sale-title {
+        font-size: 33px;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .season-sale-background {
+        animation: none;
+    }
+
+    .season-sale-button {
+        transition: none;
+    }
+
+}
+    
