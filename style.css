@@ -172,13 +172,117 @@ body {
 
 .nav-icons a:hover {
     transform: translateY(-4px);
-    color: #ff573d;
+
 }
 
 
 /* =====================================
    TABLET RESPONSIVE
 ===================================== */
+
+/* ================= MOBILE NAVBAR ================= */
+
+.menu-toggle {
+    display: none;
+    background: #111;
+    color: #fff;
+    border: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    font-size: 20px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.menu-toggle:hover {
+    background: #333 !important;
+    color: #fff !important;
+    transform: scale(1.05);
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        position: relative;
+        z-index: 1000;
+        width: 100%;
+        padding: 15px 5%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        gap: 12px;
+    }
+
+    .logo h2 {
+        font-size: 21px;
+    }
+
+    /* Hide navigation by default */
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        padding: 15px 5%;
+        border-top: 1px solid #eee;
+        border-bottom: 1px solid #eee;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+    }
+
+
+
+    .navbar nav.active {
+        display: block;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 13px 15px;
+        font-size: 15px;
+        border-radius: 10px;
+    }
+
+    /* Icons */
+
+    .nav-icons {
+        gap: 15px;
+        margin-left: auto;
+    }
+
+    .nav-icons a {
+        font-size: 19px;
+    }
+
+    /* Show menu icon */
+
+    .menu-toggle {
+        display: flex;
+        flex-shrink: 0;
+    }
+}
+
 
 @media (max-width: 900px) {
 
@@ -384,10 +488,9 @@ body {
 .hero-shop-btn:hover {
     transform: translateY(-7px);
 
-    background: #ff573d;
-    border-color: #ff573d;
 
-    box-shadow: 0 15px 30px rgba(255,87,61,0.35);
+
+    box-shadow: 0 15px 30px rgba(8, 2, 1, 0.836);
 }
 
 
@@ -1235,7 +1338,7 @@ body {
 /* IMAGE BORDER HOVER */
 
 .category-item:hover .category-image {
-    border-color: #ff573d;
+    border-color: #070707;
 
     box-shadow: 0 8px 20px rgba(0,0,0,0.12);
 
@@ -1257,7 +1360,7 @@ body {
 }
 
 .category-item:hover h3 {
-    color: #ff573d;
+    color: #030000;
 }
 
 
@@ -1556,9 +1659,8 @@ body {
 }
 
 .collection-add:hover {
-    background: #ff573d;
+
     color: #ffffff;
-    border-color: #ff573d;
 }
 
 
@@ -1571,8 +1673,7 @@ body {
 }
 
 .collection-view:hover {
-    background: #ff573d;
-    border-color: #ff573d;
+
     transform: translateY(-2px);
 }
 
