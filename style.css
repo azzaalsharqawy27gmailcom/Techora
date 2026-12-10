@@ -1850,7 +1850,7 @@ body {
 /* LABEL */
 
 .season-sale-label {
-    color: #ff9c89;
+
 
     font-size: 16px;
     font-weight: 800;
@@ -1902,10 +1902,10 @@ body {
     align-items: center;
     justify-content: center;
 
-    background: #ff573d;
+
     color: #ffffff;
 
-    border: 2px solid #ff573d;
+    border: 2px solid #0a0200;
     border-radius: 50px;
 
     text-decoration: none;
@@ -1921,11 +1921,11 @@ body {
 
 .season-sale-button:hover {
     background: #ffffff;
-    color: #ff573d;
+    color: #0c0200;
 
     transform: translateY(-7px);
 
-    box-shadow: 0 15px 30px rgba(255, 87, 61, 0.3);
+    box-shadow: 0 15px 30px rgba(10, 2, 0, 0.3);
 }
 
 
