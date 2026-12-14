@@ -3155,3 +3155,126 @@ body {
     }
 
 }
+
+
+
+
+/* FIXED NAVBAR */
+
+.navbar {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 90px;
+    background: #fff;
+    z-index: 99999;
+}
+
+/* NAVBAR HOVER */
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: transparent !important;
+    color: #666 !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* BUTTON HOVER BLACK & WHITE */
+
+.hero-shop-btn:hover,
+.promo-watch-btn:hover,
+.promo-audio-btn:hover,
+.season-sale-button:hover,
+.newsletter-form button:hover,
+.collection-actions button:hover {
+    background: #333 !important;
+    border-color: #333 !important;
+    color: #fff !important;
+}
+
+.hero-explore-btn:hover {
+    background: #f2f2f2 !important;
+    border-color: #111 !important;
+    color: #111 !important;
+}
+
+/* MOBILE MENU */
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding-top: 75px;
+    }
+
+    .navbar {
+        min-height: 75px;
+        height: 75px;
+        padding: 0 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar nav {
+        display: none !important;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 14px 5%;
+        background: white;
+        border-top: 1px solid #eee;
+        box-shadow: 0 12px 24px rgba(0,0,0,.07);
+    }
+
+    .navbar nav.active {
+        display: block !important;
+    }
+
+    .navbar .nav-links {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 4px;
+    }
+
+    .navbar .nav-links li {
+        width: 100%;
+    }
+
+    .navbar .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 12px;
+    }
+
+    .navbar .nav-icons {
+        display: flex;
+        margin-left: auto;
+        gap: 16px;
+    }
+
+    .navbar .menu-toggle {
+        display: flex;
+        width: 40px;
+        height: 40px;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 420px) {
+    .navbar .nav-icons {
+        gap: 12px;
+    }
+}
